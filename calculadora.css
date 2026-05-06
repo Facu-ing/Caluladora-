@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #e8ecf0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculadora {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 1.8rem;
+}
+
+.inputs-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 1.2rem;
+}
+
+.field {
+  flex: 1;
+  text-align: left;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="number"]:focus {
+  border-color: #3498db;
+}
+
+/* Ocultar flechas del input number */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.operaciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 1.2rem;
+}
+
+.op-btn {
+  padding: 10px 6px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #f4f6f8;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #444;
+  transition: all 0.15s;
+}
+
+.op-btn:hover {
+  background: #e8f4fc;
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.op-btn.active {
+  background: #ebf5fb;
+  border-color: #3498db;
+  color: #1a6fa0;
+  font-weight: 600;
+}
+
+#btn-calcular {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+  transition: background 0.2s;
+}
+
+#btn-calcular:hover {
+  background: #2176ae;
+}
+
+#btn-calcular:active {
+  transform: scale(0.98);
+}
+
+#resultado {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #1a1a2e;
+  background: #f4f6f8;
+  border-radius: 8px;
+  padding: 14px;
+  min-height: 52px;
+}
+
+#resultado.error {
+  color: #e74c3c;
+  background: #fdf0ee;
+}
